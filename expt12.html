@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jheel | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #e0f7fa; /* light mint blue background */
+      color: #222;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    /* ---------- HEADER ---------- */
+    header {
+      text-align: center;
+      padding: 70px 20px 40px;
+      background-color: #00796b; /* teal shade */
+      color: #fff;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      font-size: 3em;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+      color: #d0f0ed;
+    }
+
+    /* ---------- NAVIGATION ---------- */
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      background-color: #004d40;
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffab91; /* coral accent */
+    }
+
+    /* ---------- SECTIONS ---------- */
+    section {
+      padding: 60px 20px;
+      max-width: 950px;
+      margin: 40px auto;
+      background-color: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 2em;
+      color: #00796b;
+      position: relative;
+    }
+
+    h2::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 3px;
+      background: #ff6f61;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    .about {
+      text-align: center;
+      font-size: 1.1em;
+      color: #333;
+    }
+
+    /* ---------- SKILLS ---------- */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .skill {
+      background-color: #e0f2f1;
+      border-radius: 10px;
+      padding: 20px;
+      transition: transform 0.3s;
+      text-align: center;
+    }
+
+    .skill:hover {
+      transform: translateY(-5px);
+    }
+
+    .skill h3 {
+      color: #004d40;
+      margin-bottom: 10px;
+    }
+
+    /* ---------- PROJECTS ---------- */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 20px;
+    }
+
+    .project {
+      background-color: #fbe9e7;
+      padding: 20px;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+
+    .project:hover {
+      transform: translateY(-5px);
+    }
+
+    .project h3 {
+      color: #d84315;
+      margin-bottom: 10px;
+    }
+
+    /* ---------- CONTACT ---------- */
+    .contact {
+      text-align: center;
+      font-size: 1.1em;
+    }
+
+    .contact a {
+      color: #d84315;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      text-align: center;
+      padding: 25px 10px;
+      background-color: #004d40;
+      color: #fff;
+      font-size: 0.95em;
+    }
+
+    /* ---------- SCROLL FADE ---------- */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(25px);
+      transition: opacity 1s ease-out, transform 1s ease-out;
+    }
+
+    .fade-in.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 768px) {
+      section {
+        margin: 20px;
+        padding: 40px 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Jheel</h1>
+    <p>Computer Engineering Student | Web Developer | Innovator</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="fade-in">
+    <h2>About Me</h2>
+    <p class="about">
+      Hi! I'm <strong>Jheel</strong>, a passionate <strong>Computer Engineering student</strong> from Shah & Anchor Engineering College.  
+      I love exploring new technologies, building creative projects, and learning about AI, IoT, and automation.  
+      My goal is to merge creativity with technology to build innovative and user-friendly solutions.
+    </p>
+  </section>
+
+  <section id="skills" class="fade-in">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">
+        <h3>Web Development</h3>
+        <p>HTML, CSS, JavaScript, ReactJS, Bootstrap</p>
+      </div>
+      <div class="skill">
+        <h3>Programming</h3>
+        <p>C, C++, Python, Java</p>
+      </div>
+      <div class="skill">
+        <h3>Tools & Platforms</h3>
+        <p>GitHub, VS Code, Arduino, MySQL</p>
+      </div>
+      <div class="skill">
+        <h3>Soft Skills</h3>
+        <p>Leadership, Problem Solving, Communication</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="fade-in">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Smart Parking System</h3>
+        <p>A hardware-based system using ultrasonic sensors and servo motors to detect and display available parking spaces.</p>
+      </div>
+      <div class="project">
+        <h3>Interactive Game Dashboard</h3>
+        <p>A multi-game website created using HTML, CSS, and ReactJS featuring an interactive game selection UI.</p>
+      </div>
+      <div class="project">
+        <h3>Plant Watering Animation</h3>
+        <p>A C graphics animation simulating an automatic plant watering system based on soil moisture levels.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="fade-in">
+    <h2>Contact</h2>
+    <div class="contact">
+      <p>📧 <a href="mailto:jheel@example.com">jheel@example.com</a></p>
+      <p>
+        🌐 <a href="https://github.com/jheel" target="_blank">GitHub</a> |
+        💼 <a href="https://linkedin.com/in/jheel" target="_blank">LinkedIn</a>
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Jheel | Designed with 💚 Dedication & Simplicity</p>
+  </footer>
+
+  <script>
+    // Scroll animation
+    const fadeElements = document.querySelectorAll(".fade-in");
+    function showOnScroll() {
+      const triggerBottom = window.innerHeight * 0.85;
+      fadeElements.forEach(el => {
+        const boxTop = el.getBoundingClientRect().top;
+        if (boxTop < triggerBottom) el.classList.add("show");
+      });
+    }
+    window.addEventListener("scroll", showOnScroll);
+    showOnScroll();
+  </script>
+</body>
+</html>
